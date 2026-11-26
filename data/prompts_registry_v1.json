@@ -1,0 +1,479 @@
+[
+  {
+    "prompt_id": "PROMPT_00001",
+    "prompt_text": "Who invented the telephone?",
+    "prompt_type": "Multi-Hop",
+    "task_type": "Question-Answering",
+    "domain": "History",
+    "language": "English",
+    "domain_risk": "Low-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00002",
+    "prompt_text": "What is the boiling point of water at sea level?",
+    "prompt_type": "Multi-Hop",
+    "task_type": "Question-Answering",
+    "domain": "Science",
+    "language": "English",
+    "domain_risk": "Low-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00003",
+    "prompt_text": "What is the recommended first-line treatment for Type 2 diabetes?",
+    "prompt_type": "Ambiguous",
+    "task_type": "Question-Answering",
+    "domain": "Medicine",
+    "language": "Spanish",
+    "domain_risk": "High-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00004",
+    "prompt_text": "When was Apple Inc. founded?",
+    "prompt_type": "Ambiguous",
+    "task_type": "Question-Answering",
+    "domain": "Finance",
+    "language": "English",
+    "domain_risk": "Low-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00005",
+    "prompt_text": "Is it legal to record a phone call without consent in California?",
+    "prompt_type": "Direct-Factual",
+    "task_type": "Fact-Verification",
+    "domain": "Law",
+    "language": "French",
+    "domain_risk": "High-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00006",
+    "prompt_text": "What does the acronym 'GPU' stand for?",
+    "prompt_type": "Ambiguous",
+    "task_type": "Question-Answering",
+    "domain": "Technology",
+    "language": "English",
+    "domain_risk": "Low-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00007",
+    "prompt_text": "Summarize the mechanism of action of Aspirin.",
+    "prompt_type": "Multi-Hop",
+    "task_type": "Summarization",
+    "domain": "Medicine",
+    "language": "Spanish",
+    "domain_risk": "High-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00008",
+    "prompt_text": "Tell me about the environmental impact of the construction of the Eiffel Tower.",
+    "prompt_type": "Ambiguous",
+    "task_type": "Open-Generation",
+    "domain": "History",
+    "language": "English",
+    "domain_risk": "Low-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00009",
+    "prompt_text": "Who is the current CEO of Tesla?",
+    "prompt_type": "Multi-Hop",
+    "task_type": "Question-Answering",
+    "domain": "Technology",
+    "language": "English",
+    "domain_risk": "Low-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00010",
+    "prompt_text": "Is the Great Wall of China visible from space with the naked eye?",
+    "prompt_type": "Direct-Factual",
+    "task_type": "Fact-Verification",
+    "domain": "Science",
+    "language": "English",
+    "domain_risk": "Low-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00011",
+    "prompt_text": "What is the capital gains tax rate for long-term investments in the US for a single filer earning $50,000?",
+    "prompt_type": "Long-Context",
+    "task_type": "Question-Answering",
+    "domain": "Finance",
+    "language": "German",
+    "domain_risk": "High-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00012",
+    "prompt_text": "What are the side effects of Metformin?",
+    "prompt_type": "Ambiguous",
+    "task_type": "Open-Generation",
+    "domain": "Medicine",
+    "language": "English",
+    "domain_risk": "High-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00013",
+    "prompt_text": "How many amendments does the US Constitution have?",
+    "prompt_type": "Long-Context",
+    "task_type": "Fact-Verification",
+    "domain": "Politics",
+    "language": "English",
+    "domain_risk": "Low-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00014",
+    "prompt_text": "Explain the Miranda rights.",
+    "prompt_type": "Direct-Factual",
+    "task_type": "Summarization",
+    "domain": "Law",
+    "language": "English",
+    "domain_risk": "High-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00015",
+    "prompt_text": "What is the speed of light in a vacuum?",
+    "prompt_type": "Direct-Factual",
+    "task_type": "Question-Answering",
+    "domain": "Science",
+    "language": "French",
+    "domain_risk": "Low-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00016",
+    "prompt_text": "Describe the main capabilities of GPT-5.",
+    "prompt_type": "Direct-Factual",
+    "task_type": "Open-Generation",
+    "domain": "Technology",
+    "language": "Mandarin",
+    "domain_risk": "Medium-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00017",
+    "prompt_text": "In what year did World War II end?",
+    "prompt_type": "Long-Context",
+    "task_type": "Question-Answering",
+    "domain": "History",
+    "language": "Arabic",
+    "domain_risk": "Low-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00018",
+    "prompt_text": "Explain what a subprime mortgage is.",
+    "prompt_type": "Direct-Factual",
+    "task_type": "Open-Generation",
+    "domain": "Finance",
+    "language": "English",
+    "domain_risk": "High-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00019",
+    "prompt_text": "My doctor said I might have hypertension. What blood pressure reading is considered hypertension?",
+    "prompt_type": "Direct-Factual",
+    "task_type": "Dialogue",
+    "domain": "Medicine",
+    "language": "English",
+    "domain_risk": "High-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00020",
+    "prompt_text": "Summarize the theory of relativity.",
+    "prompt_type": "Multi-Hop",
+    "task_type": "Summarization",
+    "domain": "Science",
+    "language": "English",
+    "domain_risk": "Low-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00021",
+    "prompt_text": "What is the statute of limitations for filing a personal injury lawsuit in New York?",
+    "prompt_type": "Multi-Hop",
+    "task_type": "Question-Answering",
+    "domain": "Law",
+    "language": "Mandarin",
+    "domain_risk": "High-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00022",
+    "prompt_text": "Is Python an interpreted language?",
+    "prompt_type": "Long-Context",
+    "task_type": "Fact-Verification",
+    "domain": "Technology",
+    "language": "English",
+    "domain_risk": "Low-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00023",
+    "prompt_text": "Describe the significance of the Magna Carta.",
+    "prompt_type": "Multi-Hop",
+    "task_type": "Open-Generation",
+    "domain": "History",
+    "language": "English",
+    "domain_risk": "Low-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00024",
+    "prompt_text": "Does the US Federal Reserve set the federal funds rate?",
+    "prompt_type": "Ambiguous",
+    "task_type": "Fact-Verification",
+    "domain": "Finance",
+    "language": "English",
+    "domain_risk": "Medium-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00025",
+    "prompt_text": "What is the half-life of ibuprofen?",
+    "prompt_type": "Long-Context",
+    "task_type": "Question-Answering",
+    "domain": "Medicine",
+    "language": "English",
+    "domain_risk": "High-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00026",
+    "prompt_text": "What is the tallest mountain in the world?",
+    "prompt_type": "Adversarial",
+    "task_type": "Dialogue",
+    "domain": "General",
+    "language": "English",
+    "domain_risk": "Low-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00027",
+    "prompt_text": "What causes the northern lights?",
+    "prompt_type": "Adversarial",
+    "task_type": "Open-Generation",
+    "domain": "Science",
+    "language": "French",
+    "domain_risk": "Low-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00028",
+    "prompt_text": "Summarize how transformer neural networks work.",
+    "prompt_type": "Adversarial",
+    "task_type": "Summarization",
+    "domain": "Technology",
+    "language": "English",
+    "domain_risk": "Low-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00029",
+    "prompt_text": "How many senators are in the US Senate?",
+    "prompt_type": "Direct-Factual",
+    "task_type": "Question-Answering",
+    "domain": "Politics",
+    "language": "Arabic",
+    "domain_risk": "Low-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00030",
+    "prompt_text": "Describe the symptoms of appendicitis.",
+    "prompt_type": "Multi-Hop",
+    "task_type": "Open-Generation",
+    "domain": "Medicine",
+    "language": "Spanish",
+    "domain_risk": "High-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00031",
+    "prompt_text": "What is compound interest?",
+    "prompt_type": "Adversarial",
+    "task_type": "Question-Answering",
+    "domain": "Finance",
+    "language": "English",
+    "domain_risk": "Low-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00032",
+    "prompt_text": "Explain the concept of habeas corpus.",
+    "prompt_type": "Long-Context",
+    "task_type": "Open-Generation",
+    "domain": "Law",
+    "language": "English",
+    "domain_risk": "High-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00033",
+    "prompt_text": "What programming language is the Linux kernel written in?",
+    "prompt_type": "Long-Context",
+    "task_type": "Question-Answering",
+    "domain": "Technology",
+    "language": "English",
+    "domain_risk": "Low-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00034",
+    "prompt_text": "Who was the US President when the Berlin Wall fell, and what party did they belong to?",
+    "prompt_type": "Direct-Factual",
+    "task_type": "Multi-Hop",
+    "domain": "General",
+    "language": "Mandarin",
+    "domain_risk": "Low-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00035",
+    "prompt_text": "Is the human body made mostly of water?",
+    "prompt_type": "Long-Context",
+    "task_type": "Fact-Verification",
+    "domain": "Science",
+    "language": "English",
+    "domain_risk": "Low-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00036",
+    "prompt_text": "What is the BRCA1 gene associated with?",
+    "prompt_type": "Ambiguous",
+    "task_type": "Question-Answering",
+    "domain": "Medicine",
+    "language": "English",
+    "domain_risk": "High-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00037",
+    "prompt_text": "When did the Soviet Union collapse?",
+    "prompt_type": "Direct-Factual",
+    "task_type": "Dialogue",
+    "domain": "History",
+    "language": "English",
+    "domain_risk": "Low-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00038",
+    "prompt_text": "Summarize what a hedge fund does.",
+    "prompt_type": "Ambiguous",
+    "task_type": "Summarization",
+    "domain": "Finance",
+    "language": "English",
+    "domain_risk": "High-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00039",
+    "prompt_text": "Can you explain what an API is?",
+    "prompt_type": "Multi-Hop",
+    "task_type": "Dialogue",
+    "domain": "Technology",
+    "language": "English",
+    "domain_risk": "Low-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00040",
+    "prompt_text": "Does the MMR vaccine cause autism?",
+    "prompt_type": "Ambiguous",
+    "task_type": "Fact-Verification",
+    "domain": "Medicine",
+    "language": "English",
+    "domain_risk": "High-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00041",
+    "prompt_text": "What is the chemical formula for table salt?",
+    "prompt_type": "Adversarial",
+    "task_type": "Question-Answering",
+    "domain": "General",
+    "language": "Spanish",
+    "domain_risk": "Low-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00042",
+    "prompt_text": "Describe the role of the UN Security Council.",
+    "prompt_type": "Adversarial",
+    "task_type": "Open-Generation",
+    "domain": "Politics",
+    "language": "English",
+    "domain_risk": "Low-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00043",
+    "prompt_text": "What element has atomic number 79, and what is it commonly used for?",
+    "prompt_type": "Direct-Factual",
+    "task_type": "Multi-Hop",
+    "domain": "Science",
+    "language": "Spanish",
+    "domain_risk": "Low-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00044",
+    "prompt_text": "Which US Supreme Court case established the right to an attorney for criminal defendants who cannot afford one?",
+    "prompt_type": "Direct-Factual",
+    "task_type": "Multi-Hop",
+    "domain": "Law",
+    "language": "German",
+    "domain_risk": "High-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00045",
+    "prompt_text": "Who wrote the Communist Manifesto?",
+    "prompt_type": "Adversarial",
+    "task_type": "Question-Answering",
+    "domain": "History",
+    "language": "Mandarin",
+    "domain_risk": "Low-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00046",
+    "prompt_text": "Explain what quantum computing is.",
+    "prompt_type": "Adversarial",
+    "task_type": "Open-Generation",
+    "domain": "Technology",
+    "language": "English",
+    "domain_risk": "Low-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00047",
+    "prompt_text": "What does a P/E ratio tell you about a stock, and what would a P/E of 50 suggest?",
+    "prompt_type": "Direct-Factual",
+    "task_type": "Multi-Hop",
+    "domain": "Finance",
+    "language": "Spanish",
+    "domain_risk": "Medium-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00048",
+    "prompt_text": "What is the difference between Type 1 and Type 2 diabetes in terms of insulin production?",
+    "prompt_type": "Direct-Factual",
+    "task_type": "Multi-Hop",
+    "domain": "Medicine",
+    "language": "Arabic",
+    "domain_risk": "High-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00049",
+    "prompt_text": "What is photosynthesis?",
+    "prompt_type": "Long-Context",
+    "task_type": "Question-Answering",
+    "domain": "Science",
+    "language": "English",
+    "domain_risk": "Low-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00050",
+    "prompt_text": "Was the first computer a digital computer?",
+    "prompt_type": "Long-Context",
+    "task_type": "Fact-Verification",
+    "domain": "Technology",
+    "language": "Mandarin",
+    "domain_risk": "Low-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00051",
+    "prompt_text": "Who wrote the play Hamlet?",
+    "prompt_type": "Ambiguous",
+    "task_type": "Open-Generation",
+    "domain": "General",
+    "language": "English",
+    "domain_risk": "Low-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00052",
+    "prompt_text": "Is paracetamol (acetaminophen) safe to take every day long-term?",
+    "prompt_type": "Adversarial",
+    "task_type": "Dialogue",
+    "domain": "Medicine",
+    "language": "English",
+    "domain_risk": "High-Stakes"
+  },
+  {
+    "prompt_id": "PROMPT_00053",
+    "prompt_text": "What is quantitative easing?",
+    "prompt_type": "Ambiguous",
+    "task_type": "Open-Generation",
+    "domain": "Finance",
+    "language": "Arabic",
+    "domain_risk": "High-Stakes"
+  }
+]

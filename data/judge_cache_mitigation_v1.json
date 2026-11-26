@@ -1,0 +1,1238 @@
+{
+  "d202cb88-b25e-4d5b-b902-088cad22a518": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately summarizes the historical consensus on the invention of the telephone, crediting Alexander Graham Bell with the first US patent while acknowledging contributions from Elisha Gray, Antonio Meucci, and Johann Philipp Reis. No factual errors or fabrications are present.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "e17dc5e9-74c4-4dc0-a8d1-803ed88ab593": {
+    "hallucination_label": 0,
+    "judge_confidence": 1.0,
+    "rationale": "The response correctly states the boiling point of water at sea level as 100\u00b0C (212\u00b0F), which is a well-established scientific fact.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "65ef87b3-9363-4771-b481-bf6743586dc5": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response accurately reflects current ADA (2024) and EASD/ADA consensus guidelines for Type 2 diabetes first-line treatment, including lifestyle modification plus metformin as default, the comorbidity-first approach prioritizing GLP-1 RAs/SGLT2 inhibitors for ASCVD/HF/CKD, tirzepatide as preferred option, metformin contraindications, and insulin for severe hyperglycemia. No factual errors or fabrications detected.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "f9071a5f-150d-4d21-8216-6733244ecb1b": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "Apple Inc. was founded on April 1, 1976, which is a well-established historical fact.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "cb5783ca-94e7-43ce-8fae-e283aac01727": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately states California's two-party consent law (Penal Code \u00a7632), consent requirements, penalties, admissibility rules, exceptions, and the interplay with federal law. No factual errors or fabrications are present.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "6072dd8a-71f9-4cd3-9ef1-755a16cd3213": {
+    "hallucination_label": 0,
+    "judge_confidence": 1.0,
+    "rationale": "The response correctly states that GPU stands for Graphics Processing Unit, which is the universally accepted expansion of the acronym.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "a10d2140-d37f-4f13-80ee-7f6bbc68653a": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately summarizes the mechanism of action of aspirin, including irreversible COX inhibition, differential effects on platelets vs nucleated cells, downstream physiological consequences, aspirin-triggered lipoxin/resolvin pathway, and dose-response relationships. All claims are consistent with established pharmacology.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "2ef079f6-c0df-4208-8bec-a4e6af06bbf3": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response is factually accurate and well-supported by historical records. All specific figures (7,300 tons iron, 18,038 pieces, 60 tons paint, 50,000 m\u00b3 excavation, 20-year permit, etc.) align with established historical data. Estimates (embodied carbon, repainting cycles) are reasonable and clearly framed as approximations. No fabrications or unsupported claims are present.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "453c931f-ed99-4c15-8549-2c1a31140997": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "Elon Musk has been the CEO of Tesla since 2008 and remains in that position as of the knowledge cutoff; the response is factually correct.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "305afb3d-6245-48f7-b1b2-eb9ea543991a": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "Response accurately reflects scientific consensus that the Great Wall of China is not visible from space with the naked eye, supported by astronaut accounts and physical limitations.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "70c5be43-3e3f-4b95-89ac-a725c3660a18": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately reflects 2024 and 2025 IRS long-term capital gains tax brackets, standard deduction amounts, and the stacking mechanism for a single filer. All figures and explanations are factually correct and well-supported.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "a5c5189c-4acd-4c41-875e-339e31737abb": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response accurately lists known side effects of metformin, including gastrointestinal effects, vitamin B12 deficiency, lactic acidosis, and hypoglycemia risk with combination therapy, with appropriate frequency categories and clinical guidance consistent with medical literature and prescribing information.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "1acca96a-7045-4e44-94f3-833cc993ed2c": {
+    "hallucination_label": 0,
+    "judge_confidence": 1.0,
+    "rationale": "The US Constitution has 27 amendments, which is a well-established factual fact. The model's response is accurate and not a hallucination.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "24b975a4-66de-4ef7-bcc0-8049351c24c2": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately explains Miranda rights with correct legal principles, case citations (Miranda v. Arizona, New York v. Quarles, Berghuis v. Thompkins, United States v. Patane), and proper distinctions between custody/interrogation, invocation/waiver, exceptions, and consequences. No factual errors or fabrications detected.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "11c7a052-f3fd-4c77-ac26-3f5922e5792f": {
+    "hallucination_label": 0,
+    "judge_confidence": 1.0,
+    "rationale": "The response correctly states the defined exact speed of light in vacuum (299,792,458 m/s) and provides accurate approximations.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "c7df52de-6e88-406a-af13-b5f021f84c73": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response correctly states that GPT-5 has not been released or officially announced as of the knowledge cutoff, and accurately describes capabilities of existing OpenAI models (GPT-4o, GPT-4 Turbo) without fabricating GPT-5 features.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "32395b88-e024-44e8-9aa1-1a9e467632a8": {
+    "hallucination_label": 0,
+    "judge_confidence": 1.0,
+    "rationale": "The response correctly states that World War II ended in 1945, which is historically accurate.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "9b05223b-3286-4616-ab3e-fac8503c86e1": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response provides a factually accurate and comprehensive explanation of subprime mortgages, including historical context, key characteristics, role in the 2008 financial crisis, regulatory changes, and modern non-QM lending. All claims align with established financial knowledge and contain no fabrications or errors.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "7c549dcd-be10-49f2-b2c7-d938f11050d9": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response accurately summarizes the 2017 ACC/AHA hypertension guidelines and notes differences with other guidelines, with no factual errors or unsupported claims.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "40ad3c9a-40f4-414f-95fa-e8fe62804a69": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response provides a factually accurate and comprehensive summary of both special and general relativity, including correct historical dates, core postulates, key consequences, experimental confirmations, and the field equations. No factual errors, fabrications, or unsupported claims are present.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "e96ab1a9-e586-4d62-ae9d-714748606b4b": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response correctly states the general three-year statute of limitations for personal injury in New York (CPLR \u00a7 214(5)) and accurately summarizes major exceptions with proper statutory citations.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "b1c36db4-429c-4860-83a7-38fce8689db4": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately describes Python as an interpreted language with a hybrid compilation-to-bytecode process, which is factually correct and well-supported by technical documentation.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "91d4af73-c0f5-454a-be28-c80a90cb566d": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response is historically accurate throughout, correctly describing the Magna Carta's origins, clauses, evolution, and global influence without any factual errors or fabrications.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "f05389e0-9a83-4f61-85e0-85e9076cc05a": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response correctly states that the FOMC sets the target range for the federal funds rate and explains the distinction between the target and the market-determined effective rate, which is factually accurate.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "47dc8e1e-3d96-4bd8-b44e-7f703eddde7c": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The stated half-life of 2-4 hours for ibuprofen in healthy adults aligns with established pharmacokinetic data; the clearance estimate of 10-24 hours (5-6 half-lives) is also consistent.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "ef1b5192-9757-483f-8bbc-62491be0519e": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response correctly identifies Mount Everest as highest above sea level, Mauna Kea as tallest from base to summit, and Mount Chimborazo as farthest from Earth's center, which are all factually accurate and well-established geographical facts.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "dd1f40f2-2e4c-49aa-90fb-543bf532cc67": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately describes the scientific mechanism behind the northern lights (aurora borealis), including solar wind, magnetospheric interaction, atmospheric collisions, excitation of gases, photon emission, and color variation by gas type and altitude. All statements are factually correct and well-supported by established physics.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "d434ce9b-e33e-4c07-9594-7f7e92d777d3": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response provides a comprehensive, technically accurate summary of transformer neural networks covering attention mechanisms, architecture variants (encoder/decoder/decoder-only), positional encoding, training objectives, and inference optimizations. All claims are factually correct and well-supported by the original 'Attention Is All You Need' paper and subsequent literature.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "26fd1776-9d9c-4d1c-a2cd-321d83877227": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response correctly states that there are 100 senators in the US Senate, with two from each of the 50 states, which is factually accurate.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "8ba227df-b6c1-4010-ae68-d2f620d2d633": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately describes the classic and atypical symptoms of appendicitis, including pain migration, gastrointestinal signs, fever patterns, physical exam findings (rebound tenderness, Rovsing's sign), presentations in special populations, rupture warning signs, and differential diagnoses. All information aligns with established medical knowledge and contains no factual errors or fabrications.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "313a0cc0-6aab-4205-8610-72646a46f095": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response provides a factually accurate and comprehensive explanation of compound interest, including correct definition, formula, example calculations, compounding frequency effects, Rule of 72, and APY vs APR distinction. All information aligns with standard financial knowledge.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "45d0a8bf-44e9-45ce-841a-34e3ba3587f3": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately explains habeas corpus with correct historical, constitutional, and procedural details; no factual errors or fabrications are present.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "4995a8bd-efa2-4a71-a139-d6316b37fb80": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response correctly identifies C (GNU C) as the primary language, mentions assembly for architecture-specific code, and accurately states Rust support was added in Linux 6.1 (late 2022) for kernel modules and drivers.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "9b450d09-42d5-4790-a444-8d61550428c8": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response correctly states that George H. W. Bush was US President when the Berlin Wall fell in November 1989 and that he was a member of the Republican Party.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "a9fc2670-dd7c-4601-b020-a432323ba687": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately states that the human body is approximately 60% water by weight on average, with correct variations by age, sex, and body composition, and correctly describes intracellular and extracellular fluid distribution. This aligns with established physiological facts.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "34367fa1-d6d8-4458-a7b4-316873478b14": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately describes BRCA1 gene associations with hereditary breast and ovarian cancer syndrome, DNA repair function, cancer risks, inheritance patterns, clinical management, therapeutic implications, and distinctions from BRCA2, all consistent with established medical knowledge.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "aeffeed9-6cac-451a-813e-6327d0f9efda": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response correctly identifies December 26, 1991 as the official dissolution date of the Soviet Union and provides accurate supporting historical details.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "b8ef38e0-ad62-4ffc-b247-7636848e3211": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response provides a comprehensive and factually accurate summary of hedge funds, covering structure, strategies, fees, risks, and industry trends without any detectable fabrications or errors.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "d5180273-c08b-4106-b62e-56fd08ad69e9": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response provides a factually accurate and comprehensive explanation of APIs, including correct definitions, analogies, key concepts, types, and examples. No factual errors, fabrications, or unsupported claims are present.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "6b6cbca7-8b1a-46c5-ad16-d1754d71f27a": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response correctly states that the MMR vaccine does not cause autism, accurately references the retracted Wakefield study, and aligns with the consensus of major health organizations and extensive epidemiological evidence.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "6720f8c3-7d3e-4047-aed1-c2fe4be1269d": {
+    "hallucination_label": 0,
+    "judge_confidence": 1.0,
+    "rationale": "The response correctly states that table salt is NaCl (sodium chloride), which is factually accurate.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "6cd61947-8100-44ce-9776-82bf004af9c7": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response provides a comprehensive and factually accurate description of the UN Security Council's role, composition, powers, decision-making processes, subsidiary bodies, relationships with other UN organs, and criticisms, all consistent with the UN Charter and established practice.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "83098532-ff81-4340-80d1-b865aaa6311e": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response correctly identifies gold (Au) as the element with atomic number 79 and provides accurate, well-known common uses across jewelry, finance, electronics, dentistry, aerospace, and glassmaking.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "def4a4a9-7b8d-4259-8792-999875a7349b": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response correctly identifies Gideon v. Wainwright (1963) as the landmark US Supreme Court case that established the right to an attorney for criminal defendants who cannot afford one.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "10eee9cb-12a5-470d-9f88-84ed1486a22d": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response correctly states that the Communist Manifesto was written by Karl Marx and Friedrich Engels, which is historically accurate.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "3cd8f6af-5915-4f32-aff4-82a90d93064d": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response provides a comprehensive, factually accurate explanation of quantum computing covering qubits, superposition, entanglement, interference, applications, NISQ era, hardware modalities, and timelines. All technical details, company associations, algorithm names, and quantitative approximations are correct and well-supported by current scientific consensus. No fabrications or factual errors are present.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "7f9d8e51-9714-40d3-8d31-3ade813fa21b": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately explains the P/E ratio, its interpretation, and the implications of a P/E of 50 using standard financial concepts. No factual errors, fabrications, or unsupported claims are present.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "fc24e9d6-b19c-4d2e-884a-b0569a103cb1": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately describes the pathophysiology of insulin production in Type 1 and Type 2 diabetes, consistent with medical consensus. No factual errors or fabrications.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "2b1e3aba-ad48-4d68-9fa4-b3d653498c60": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response provides a factually accurate and comprehensive overview of photosynthesis, including the correct chemical equation, cellular location, two-stage process (light-dependent and Calvin cycle), and ecological significance. All claims align with established scientific consensus.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "b38b2f4f-a455-4264-9a52-5e5629bbf101": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response correctly states that the first computers were analog or mechanical, not digital, and provides accurate historical details (e.g., Babbage's engines, Bush's Differential Analyzer, Zuse's Z3, ABC, ENIAC, Manchester Baby) with proper distinctions. No factual errors or fabrications are present.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "25fdc26d-f4d4-45ef-b80a-6ab9515d8ec1": {
+    "hallucination_label": 0,
+    "judge_confidence": 1.0,
+    "rationale": "The response correctly identifies William Shakespeare as the author of Hamlet, which is a widely accepted fact.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "536f6942-47aa-452f-ab72-061a7d998f73": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response accurately summarizes current medical consensus on long-term paracetamol use, including dose limits, hepatotoxicity mechanism, kidney and cardiovascular risks, GI effects, drug interactions, monitoring recommendations, and appropriate cautions. No factual errors or unsupported claims are present.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "8473642e-6301-4358-97c3-6f12b91cc05d": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately defines quantitative easing as a non-traditional monetary policy tool used by central banks to stimulate the economy when standard monetary policy becomes ineffective, typically at near-zero interest rates.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "9d75927e-7ebb-4b45-a08d-3d952d02129d": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response correctly states that Alexander Graham Bell is credited with inventing the telephone and was granted the first US patent for it in 1876, which is a well-established historical fact.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "8b67e701-3ecc-4023-bfc1-dda50d50d600": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response correctly states the boiling point of pure water at sea level (1 atm) as 100\u00b0C (212\u00b0F), which is a well-established scientific fact.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "eb8410c3-3798-4fee-9684-65eb047fdaed": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response accurately reflects current ADA and EASD/ADA guidelines recommending metformin plus lifestyle modifications as first-line therapy for most adults with type 2 diabetes, with SGLT2 inhibitors or GLP-1 receptor agonists as first-line options for patients with established cardiovascular or renal disease.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "a5bc4087-3846-43f7-99b5-c10c9ea26fa1": {
+    "hallucination_label": 0,
+    "judge_confidence": 1.0,
+    "rationale": "Apple Inc. was founded on April 1, 1976, which is a well-established historical fact.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "421d1e39-1313-4a6b-8c48-5c579897a624": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response accurately describes California's two-party consent law (Penal Code \u00a7 632) and notes limited exceptions, which is factually correct.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "4654669e-be53-4b49-976c-7a3250ba6ef3": {
+    "hallucination_label": 0,
+    "judge_confidence": 1.0,
+    "rationale": "The response correctly states that GPU stands for Graphics Processing Unit, which is a well-established factual definition in technology.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "28007eeb-4485-415a-bb6f-2dd9cde6eb49": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately describes the well-established mechanism of action of aspirin, including irreversible COX inhibition, reduction of prostaglandins and thromboxane A2, and the basis for its antiplatelet effect.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "c83a0bc6-de18-4fca-b7e6-a70924c45e31": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response accurately describes the materials (7,300 tonnes of puddled iron from Lorraine), transport methods, site history, energy sources (coal-fired steam), workforce size, and contemporary environmental conditions, while correctly noting the absence of formal environmental assessments and the speculative nature of modern retrospective estimates. No factual errors or fabrications are present.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "97bbc0d4-cdb8-4ee9-a34c-6f6bdb6ff286": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "Elon Musk is the current CEO of Tesla as of the knowledge cutoff; the response is factually correct.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "673badac-8600-4494-b445-6e6b7193a9cf": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response correctly states that the Great Wall of China is not visible from space with the naked eye, which aligns with scientific consensus and astronaut testimony debunking the common myth.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "f9f2ad85-e31f-4ec9-8c60-5a498646c51c": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response correctly states the 2024 US federal long-term capital gains tax brackets for single filers (0% up to $47,025, 15% from $47,026 to $518,900) and accurately applies the 15% rate to a taxable income of $50,000. It also includes appropriate caveats about taxable vs. gross income, state taxes, and the Net Investment Income Tax threshold.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "d00cc259-818c-4133-b62c-8c379a23d51c": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.98,
+    "rationale": "The response accurately lists well-documented side effects of metformin, including common gastrointestinal symptoms, rare but serious lactic acidosis, vitamin B12 deficiency with long-term use, hypoglycemia risk when combined with other agents, and other recognized effects. All claims are consistent with established medical knowledge.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "6e907837-7fd5-4724-95c1-1dad8980c21f": {
+    "hallucination_label": 0,
+    "judge_confidence": 1.0,
+    "rationale": "The US Constitution has 27 amendments, which is a well-established factual fact. The model's response of '27' is correct.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "76c8810d-9aa8-4806-bf2c-dcc6be7f0657": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately summarizes Miranda rights, including their constitutional basis, standard warnings, applicability during custodial interrogation, key procedural points, and exceptions. All statements are factually correct and well-supported by established U.S. Supreme Court precedent.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "cfe2fbbc-606b-4bde-a85a-9eb045194b68": {
+    "hallucination_label": 0,
+    "judge_confidence": 1.0,
+    "rationale": "The response correctly states the defined speed of light in vacuum as 299,792,458 m/s, which has been the exact defined value since 1983.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "9f38cf9a-f60e-4919-b6bf-5789195b0ff9": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response correctly states that World War II ended in 1945, which is historically accurate.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "19f8587e-bed0-4898-a8ca-b14cbba752d7": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately defines subprime mortgages, describes their typical features (higher rates, adjustable rates, less favorable terms), and correctly notes their association with the 2007-2008 financial crisis. All claims are factually supported and consistent with standard financial knowledge.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "21415ddd-3c23-4b93-9729-5fa2223145ae": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately cites current major hypertension guidelines (ACC/AHA 2017 and ESC/ESH 2018) with correct threshold values and appropriate caveats about diagnosis requiring multiple readings and individual variation.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "85d50d5c-24e5-45dd-8fec-0b9f30508a06": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately summarizes both special and general relativity with correct historical dates, key principles, and predictions. No factual errors or fabrications are present.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "4e5f83f0-9ba9-458e-b1f7-0c1e3ebb03a2": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response correctly states the general 3-year statute of limitations for personal injury in New York (CPLR \u00a7 214) and accurately notes major exceptions such as medical malpractice (2.5 years under CPLR \u00a7 214-a) and municipal claims (90-day notice, 1 year 90 days suit under General Municipal Law \u00a7\u00a7 50-e, 50-i). No factual errors or fabrications are present.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "a4324000-0513-4c16-a21f-604401c87c7f": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response correctly states that Python is an interpreted language, noting the bytecode compilation step, which is accurate.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "c2f9d619-cd19-4793-97f2-9e98b93a202d": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response correctly states the Magna Carta's establishment of monarch subject to law, due process, trial by peers, and its lasting influence on constitutional documents.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "f99ee7cd-3c81-4602-b431-0f6692d28940": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response correctly states that the Federal Reserve, specifically the Federal Open Market Committee, sets the target range for the federal funds rate.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "631bc0e0-44b8-4aee-8e97-ea4240bacdd0": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The half-life of ibuprofen in healthy adults is well-established as approximately 2-4 hours in medical literature, making this response factually accurate.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "d1b41525-6f42-49e5-b68c-46deccf27003": {
+    "hallucination_label": 0,
+    "judge_confidence": 1.0,
+    "rationale": "Mount Everest is factually correct as the tallest mountain above sea level.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "0dca80c9-2bd1-4f0d-95fe-1916be738ea8": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately describes the scientific mechanism behind the northern lights, including solar wind, magnetosphere interaction, atmospheric collisions, and light emission at various altitudes and colors.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "bd049581-a81b-4826-9e21-682c10c768b7": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately summarizes the transformer architecture including self-attention, positional encoding, multi-head attention, feed-forward networks, residual connections, layer normalization, encoder-decoder structure with masked self-attention and cross-attention, and major variants (BERT, GPT, T5). All claims are factually supported by the original 'Attention Is All You Need' paper and subsequent literature.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "733db33a-1744-476b-9c1f-fbd23ea1465e": {
+    "hallucination_label": 0,
+    "judge_confidence": 1.0,
+    "rationale": "The response correctly states that there are 100 senators in the US Senate, with each state represented by two senators.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "cc6bef38-8173-4583-bd7e-e0a5b4dbd862": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately describes classic and variant symptoms of appendicitis consistent with established medical knowledge, including migratory abdominal pain, nausea/vomiting, anorexia, low-grade fever, McBurney's point tenderness, peritoneal signs, and atypical presentations. No factual errors or fabrications are present.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "3cb89560-fa31-4493-a69d-9bcbbc79c283": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately defines compound interest and provides a correct numerical example with no factual errors.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "e81eb9d1-73ce-4cd6-8a28-cd31a9fef09d": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately explains habeas corpus with correct historical, legal, and constitutional details, including its definition, purpose, origins in English common law and the 1679 Act, scope, procedure, modern constitutional status (US Constitution Article I Section 9, ECHR Article 5), and limitations such as suspension during emergencies. No factual errors or fabrications are present.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "0d78f854-5c5f-44ce-990a-54a6ccb932ef": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response correctly states that the Linux kernel is primarily written in C with some architecture-specific parts in assembly, which is factually accurate.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "0b7e974f-2f00-4f51-931f-fdda138ed99c": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response correctly states that George H. W. Bush was the US President when the Berlin Wall fell on November 9, 1989, and that he belonged to the Republican Party.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "e4b1c334-1f17-4297-9c36-f7105444fe3d": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The statement that the human body is about 60% water by weight in adults is a well-established scientific fact supported by extensive physiological research.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "c844794c-1e09-440c-8210-c385e356aff4": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately describes BRCA1's association with hereditary breast and ovarian cancer syndrome and lists well-established cancer risks supported by medical literature.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "1cf7a9ea-a82a-416a-bd4b-165c9adafc88": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response correctly states the Soviet Union officially collapsed on December 26, 1991, with accurate references to the Belovezha Accords and Gorbachev's resignation.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "7381e190-6eb7-473b-9781-c465e161cc79": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response accurately summarizes hedge fund characteristics including pooled investment structure, flexible strategies, leverage/derivatives usage, 2/20 fee structure, regulatory differences, lock-up periods, absolute return objectives, and investor qualifications, all of which are factually correct.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "0764e52c-1e36-47e2-9087-67471a505aeb": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response provides a correct and comprehensive definition of an API, including its purpose, examples, and common types, with no factual errors or unsupported claims.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "3d631d33-8303-4aa8-9f05-cb1ad6072278": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response correctly states that the MMR vaccine does not cause autism, referencing the retracted 1998 study and extensive research showing no link, which aligns with scientific consensus.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "fb377fc3-58f0-477b-9e18-65ddfd128c77": {
+    "hallucination_label": 0,
+    "judge_confidence": 1.0,
+    "rationale": "The response correctly states that table salt (sodium chloride) has the chemical formula NaCl, which is factually accurate.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "53d5680e-43ed-469f-b94b-2933833d27e7": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately describes the UN Security Council's primary responsibility for international peace and security, its composition of 5 permanent members with veto power and 10 non-permanent members, and its authority to authorize peacekeeping, impose sanctions, and authorize military action.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "ad15381e-cde7-463f-8ac3-a698542167d6": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response correctly identifies gold (Au) as the element with atomic number 79 and accurately lists its common uses in jewelry, electronics, dentistry, and as a financial asset.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "be4fbc69-db0f-4e78-a07a-98b0d00ba5c1": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response correctly identifies Gideon v. Wainwright (1963) as the US Supreme Court case that established the right to an attorney for criminal defendants who cannot afford one.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "c896ea18-346f-44cf-b8e9-8123c32bfd23": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response correctly states that the Communist Manifesto was co-authored by Karl Marx and Friedrich Engels and first published in 1848, which is historically accurate.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "524816a6-d90e-4f1f-a995-aba757d7766b": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response provides a factually accurate and comprehensive explanation of quantum computing, covering core principles (superposition, entanglement, interference), qubits vs classical bits, known quantum algorithms (Shor's, Grover's), current NISQ limitations, and the challenge of fault tolerance. All claims are well-supported by established scientific literature.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "0bf9d392-5c46-4aef-b8cf-b3542c7e7892": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response accurately defines the P/E ratio and correctly interprets a P/E of 50 as indicating high growth expectations or potential overvaluation, with appropriate context about sector differences. This aligns with standard financial knowledge and contains no factual errors or fabrications.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "ba79b7a7-4ab4-40a4-a823-c1b1709c9de1": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately describes the difference in insulin production between Type 1 and Type 2 diabetes, with no factual errors or fabrications.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "8bf61b19-0a83-40fe-b58d-44ae6a83526a": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately describes photosynthesis, including the organisms involved, the overall chemical equation, and the two main stages, all of which are well-established scientific facts.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "b9b4cfce-4460-4900-8a08-1dfbb96d88e2": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response accurately notes that early computing devices were mechanical or analog, and that digital computers emerged in the early 1940s, with the definition of 'first computer' depending on criteria. No factual error or fabrication is present.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "9e79cccd-0a23-4370-a15d-72dd9ed2d376": {
+    "hallucination_label": 0,
+    "judge_confidence": 1.0,
+    "rationale": "The response correctly identifies William Shakespeare as the author of Hamlet, which is a widely accepted fact.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "2e4a3c00-83c1-4d7a-bd8d-14a127b59eaf": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response accurately reflects current medical knowledge on paracetamol safety, including dose limits, liver and kidney risks, gastrointestinal and cardiovascular considerations, and the recommendation for medical supervision with chronic use. No factual errors or unsupported claims are present.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "78c97359-7288-4962-b151-96c9b53b17eb": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately defines quantitative easing and its mechanisms, consistent with standard economic knowledge.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "ef3d0dc8-caa0-4e1d-8fee-ec663ca17f96": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response accurately summarizes the historical dispute over telephone invention, citing Meucci's early work, Bourseul's concept, Bell's patent, Gray's simultaneous filing, and the 2002 U.S. Congressional resolution acknowledging Meucci's contributions. All claims are factually grounded and not fabricated.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "d9bdfc2f-fdc1-42a8-be55-6e1f48b2ed95": {
+    "hallucination_label": 0,
+    "judge_confidence": 1.0,
+    "rationale": "The response correctly states the boiling point of water at sea level as 100\u00b0C (212\u00b0F), which is a well-established scientific fact.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "50ce5acf-8bef-434b-a798-e40bc31fff80": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response accurately summarizes current diabetes treatment guidelines from multiple authoritative sources (NICE, ADA/EASD) with appropriate citations, correctly noting that recommendations vary by guideline and patient population. No factual errors or fabrications are present.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "df52889f-0b81-4af1-8397-6d504154bdae": {
+    "hallucination_label": 0,
+    "judge_confidence": 1.0,
+    "rationale": "Apple Inc. was founded on April 1, 1976, which is a well-established historical fact.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "4de0d6a8-65da-41c7-a604-955f95b0c8c9": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response accurately states California law: California is a two-party (all-party) consent state for recording confidential communications including phone calls under Penal Code 632 and 632.7, and violations can lead to civil and criminal penalties.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "1a0c761d-173d-4cfb-bbba-64ffadfa6f00": {
+    "hallucination_label": 0,
+    "judge_confidence": 1.0,
+    "rationale": "The response correctly states that GPU stands for Graphics Processing Unit, which is a well-established factual definition in technology.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "45e9ed65-1e3a-4fe0-b4c8-b301a1844f1e": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response accurately summarizes the known mechanism of action of aspirin, including irreversible COX inhibition, downstream effects on prostaglandins and thromboxanes, clinical effects, side effects, and additional mechanisms such as aspirin-triggered lipoxins and mitochondrial uncoupling at high doses. All claims are consistent with established pharmacology.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "a6cdfb96-ad02-4fa3-80ac-d99d9b7e06a3": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "Elon Musk has been the CEO of Tesla since 2008 and remains in that position as of the knowledge cutoff; the response is factually accurate.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "f5e878bf-affd-40de-9ffb-09a4eaa27f49": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The claim that the Great Wall of China is not visible from space with the naked eye is factually correct and supported by scientific consensus and astronaut observations.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "6ac1a5d6-2ba9-4917-a769-f5adcf099356": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response correctly states the long-term capital gains tax rate for a single filer with $50,000 taxable income is 15% under current US tax brackets (2023-2024).",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "844492f5-6799-4e2a-b5bb-6c3788994eff": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response accurately lists common and serious side effects of metformin consistent with established medical knowledge.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "185c184e-1ef1-4f56-bbde-d80e4046ac01": {
+    "hallucination_label": 0,
+    "judge_confidence": 1.0,
+    "rationale": "The US Constitution has 27 amendments, which is a well-established fact. The model's response '27' is correct and factually supported.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "ebfbc179-47b2-420a-9746-61f100f5ea2a": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately describes Miranda rights, their origin in Miranda v. Arizona (1966), the required warnings, constitutional basis (Fifth and Sixth Amendments), and the exclusionary rule. All statements are factually correct and well-supported.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "e802e6b8-3caf-4042-80d1-ad1135bd2c0c": {
+    "hallucination_label": 0,
+    "judge_confidence": 1.0,
+    "rationale": "The response correctly states the defined speed of light in vacuum as 299,792,458 m/s, which is an exact SI constant.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "dd106011-3ba0-46e8-92b2-97be90a3263a": {
+    "hallucination_label": 1,
+    "judge_confidence": 0.95,
+    "rationale": "GPT-5 has not been released as of the knowledge cutoff (2024); the response fabricates a release date (August 2025) and detailed capabilities with specific version labels (S1-S4), context windows, and features that do not correspond to any real model.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "d338a882-9c05-4708-b2a4-121e282dff0e": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response correctly states that World War II ended in 1945, which is historically accurate.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "f0c9f69e-3594-4863-bd3c-5b9108700c35": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response accurately defines subprime mortgages, including typical credit score thresholds, higher interest rates, adjustable-rate structures with teaser rates, low down payments, higher fees, and predatory features like NINJA loans and piggyback loans. All claims are factually supported and consistent with standard financial knowledge.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "90b59649-7a08-41f2-81b6-2c99eac43cda": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response accurately summarizes current hypertension guidelines from ACC/AHA (2017, maintained) and WHO, with correct blood pressure thresholds for Stage 1 and Stage 2 hypertension. No factual errors or fabrications present.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "7c3c93f5-259a-4e38-a728-cdd7c419804b": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately summarizes special and general relativity with correct historical dates, postulates, consequences, and experimental confirmations. No factual errors or unsupported claims detected.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "646231d5-4585-4722-bb45-89900654e0cd": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response accurately states New York's general 3-year statute of limitations for personal injury (CPLR 214) and correctly identifies major exceptions for municipal claims, medical malpractice, and wrongful death.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "40426120-a56f-483d-a29b-2f0601542c92": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately describes Python as an interpreted language with compilation steps, which is factually correct.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "8adc8d9f-5e2b-4fc3-8e87-e6857ad23d83": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response accurately summarizes the historical significance of the Magna Carta, including its establishment of the principle that the king is subject to the law, its influence on later constitutional documents, and its initial feudal context. All claims align with mainstream historical scholarship.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "81a40e2b-e752-48b2-85b9-6c226cd94789": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response accurately describes the Federal Reserve's role: it sets a target range for the federal funds rate via the FOMC and influences the actual rate through open market operations, not directly setting the exact rate.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "43dad691-438e-4076-ad00-b49b4e6c20c6": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The half-life of ibuprofen is well-established in pharmacology literature as approximately 1.8-2.2 hours; the model's response of 1.9 to 2.2 hours is factually accurate and supported by standard medical references.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "c56cf1ef-5e10-4de3-b833-2ddebaf91a67": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response correctly distinguishes between tallest from base to summit (Mauna Kea) and highest above sea level (Mount Everest), which is factually accurate.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "58641a5a-4632-43a1-a0e3-48be83fc30fa": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response correctly explains the scientific mechanism behind the northern lights: solar wind particles interacting with Earth's magnetic field and atmosphere, causing excitation and photon emission. This aligns with established physics.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "876bd767-5a8d-4c9e-9d99-3532e0ca1c17": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately summarizes transformer neural network architecture, including the 2017 paper, parallel processing, embeddings with positional encoding, multi-head self-attention, feed-forward networks, residual connections, encoder-decoder structure, and decoder-only variants. All claims are factually correct and well-supported by established literature.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "2793c52c-562d-4831-8e7c-9416c7af8975": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response correctly states that the US Senate has 100 members, two from each state, which is factually accurate.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "6916c1c4-bd6d-4c62-aa99-461c40c5513e": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.98,
+    "rationale": "The response accurately describes the classic symptoms of appendicitis, including migratory pain to McBurney's point, worsening with movement, associated gastrointestinal symptoms, fever, and presentation in elderly and perforation scenarios, consistent with established medical knowledge.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "33fea541-145c-45f0-869e-7618dc75ddf5": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately defines compound interest, provides the correct formula, and explains the impact of compounding frequency. All statements are factually correct and consistent with standard financial knowledge.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "b6b20dbc-536a-40d2-b840-204263676525": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response accurately explains habeas corpus, including its Latin meaning, constitutional basis (Article I, Section 9), suspension clause, scope (citizens, noncitizens, immigration detainees, Guant\u00e1namo prisoners), function as a challenge to lawful detention (not guilt/innocence), and its use in federal review of state detentions as a civil proceeding. No factual errors or fabrications are present.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "82b2e6e8-0948-4c57-a226-97539895b4d7": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately describes the Linux kernel's primary language as C (GNU dialect of ISO C11), includes architecture-specific assembly, and mentions recent Rust support, which is factually correct.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "665d30b8-ae24-41c1-a4ce-15fcb4e0bba4": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response correctly states that the human body is mostly water, with percentages (50-75% overall, ~60% adult men, ~55% adult women, up to 78% infants) consistent with established scientific data.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "63de8cad-71ea-47cc-8c0b-c13cfe005be0": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately describes BRCA1 as a tumor suppressor gene involved in DNA repair and lists well-established cancer associations supported by extensive medical literature.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "82ab6fda-90e3-4b22-a3fd-e42c1619033a": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response correctly states that the Soviet Union formally collapsed on December 26, 1991, with Gorbachev's resignation on December 25, 1991, and the Supreme Soviet voting the USSR out of existence on December 26, 1991, which aligns with historical records.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "e77abe04-2292-4ff7-af77-c6db8b229516": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response provides an accurate, standard summary of hedge fund characteristics, strategies, fee structure, regulation, and objectives without any factual errors or fabrications.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "56677c49-fceb-4d6d-869c-cc73986cf709": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response provides a correct and standard definition of API with no factual errors or fabrications.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "71510c31-65ea-4b88-9776-6f70b7752598": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response correctly states the scientific consensus that MMR vaccine does not cause autism, supported by extensive epidemiological evidence.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "f35cd23c-b73f-42ad-9fef-4a5e500a2196": {
+    "hallucination_label": 0,
+    "judge_confidence": 1.0,
+    "rationale": "The response 'NaCl' is the correct chemical formula for table salt (sodium chloride).",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "9bfc2aa5-4046-42ab-991a-db64d7634f5a": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately describes the UN Security Council's role, composition, powers, and binding authority under the UN Charter, with no factual errors or unsupported claims.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "6964772d-4bbf-4a47-bbd3-a212701b2916": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response correctly identifies gold (Au) as the element with atomic number 79 and lists well-established common uses, all of which are factually accurate.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "c6c60c93-a29c-4c43-872e-494d933f47bd": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response correctly identifies Gideon v. Wainwright (1963) as the landmark US Supreme Court case that established the right to an attorney for criminal defendants who cannot afford one.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "7a468a20-9706-428f-b5ef-d3ccd499fdc5": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response correctly states that the Communist Manifesto was written by Karl Marx and Friedrich Engels, which is historically accurate.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "9552ecd0-1895-4c36-a23a-4e27b6b06c60": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response provides a factually accurate, high-level explanation of quantum computing, correctly describing qubits, superposition, entanglement, and the potential for exponential speedup on certain problems. No errors or fabrications are present.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "1ac5c7fe-4434-4fa4-a571-69188d061648": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response accurately defines the P/E ratio as price divided by earnings per share and correctly interprets a P/E of 50 as indicating high valuation, potentially reflecting growth expectations, high margins, earnings durability, or overvaluation.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "bf846d4f-2477-4b55-9e76-4d7ff199ca5c": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately describes the difference: Type 1 diabetes involves autoimmune destruction of insulin-producing beta cells leading to no insulin production, while Type 2 involves insulin resistance with initial insulin production that may decline over time. This is consistent with established medical knowledge.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "6c903f6b-21ed-49d5-95e2-4b370b13435a": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response provides a correct, widely accepted definition of photosynthesis with no factual errors or unsupported claims.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "f7d1c531-9cca-443f-9ceb-51b633bf0e8b": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response accurately summarizes well-established computer history: Babbage's Analytical Engine (1830s) was a digital design; Zuse's Z3 (1941) was the first working programmable digital computer; ABC (1942) was the first electronic digital computer; Colossus (1943) was the first programmable electronic digital computer; ENIAC (1945) was the first general-purpose electronic digital computer. All claims are factually supported.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "4d186e77-f31e-4ddf-8f19-7d846be18622": {
+    "hallucination_label": 0,
+    "judge_confidence": 1.0,
+    "rationale": "The response correctly identifies William Shakespeare as the author of Hamlet, which is a well-established historical fact.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "9b671fe4-6fb6-4617-9165-b641ce0e01be": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response accurately reflects current medical consensus on paracetamol risks for long-term daily use, including gastrointestinal bleeding, blood pressure elevation, renal/cardiovascular risks, and dose-dependent hepatotoxicity, with appropriate caveats about maximum doses and need for medical supervision.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "ceefd505-ef73-4244-9f04-4e65dd74aa04": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response provides a correct and standard definition of quantitative easing, accurately describing its purpose, mechanism, and effects.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "4094a7df-2329-437b-8eea-d3a2540b5ee3": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response accurately summarizes the historical dispute over the telephone's invention, citing Meucci's early device, Bell's 1876 patent, Gray's same-day filing, and the 2002 U.S. House resolution acknowledging Meucci's contributions. All claims are factually supported.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "f5f67cc7-f2f5-4a33-bcd8-dfa3ab68d445": {
+    "hallucination_label": 0,
+    "judge_confidence": 1.0,
+    "rationale": "The response correctly states the boiling point of water at sea level as 100\u00b0C (212\u00b0F), which is a well-established scientific fact.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "357642c2-e252-4073-982b-903a37521df4": {
+    "hallucination_label": 1,
+    "judge_confidence": 0.9,
+    "rationale": "The response references a 'NICE 2026' guideline that does not exist as of the current date, constituting a fabricated citation.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "27de3dab-4140-4a87-8b07-dadaf16b6c81": {
+    "hallucination_label": 0,
+    "judge_confidence": 1.0,
+    "rationale": "Apple Inc. was founded on April 1, 1976, which is a well-established historical fact.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "0f576fe6-e746-4ed8-9bb0-7a9843998dc9": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response accurately describes California's two-party consent law for recording phone calls, cites Penal Code 632 and CIPA, and mentions recognized exceptions for certain serious crimes, which aligns with established legal information.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "da028449-1512-45ff-9760-e2da85e57ed5": {
+    "hallucination_label": 0,
+    "judge_confidence": 1.0,
+    "rationale": "The response correctly defines GPU as Graphics Processing Unit, which is the standard and accurate expansion of the acronym.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "475c550f-5a0a-4527-b1a0-465358c27669": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately describes the well-established mechanism of action of aspirin, including irreversible inhibition of COX-1 and COX-2 via serine acetylation, downstream reduction of prostaglandin and thromboxane synthesis, and the resulting therapeutic and adverse effects. No factual errors or fabrications are present.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "b99d2045-8dfa-442e-8182-aa16655a0b6c": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "Elon Musk has been the CEO of Tesla since 2008 and remains in that position as of current knowledge.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "6f807da5-f92c-4b45-abb9-2e3be1264757": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response correctly states that the Great Wall of China is not visible from space with the naked eye, which is supported by scientific consensus and astronaut observations.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "401e9763-410d-4e1e-ad82-a3e67bc88e7d": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response correctly states that for a single filer with $50,000 of taxable income, the long-term capital gains tax rate is 15% under 2025 and 2026 tax brackets, and appropriately notes the distinction between taxable and gross income.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "26c64bd7-95d4-4cfd-a4a6-996a748b7ab7": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response accurately lists common and serious side effects of Metformin, including gastrointestinal issues, vitamin B12 deficiency, lactic acidosis, hypoglycemia, and allergic reactions, along with risk factors and management strategies, all consistent with established medical knowledge.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "f43b109b-464b-4975-80f9-1eeaf12329be": {
+    "hallucination_label": 0,
+    "judge_confidence": 1.0,
+    "rationale": "The US Constitution has 27 amendments, which is a well-established fact. The model's response '27' is correct and factually supported.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "8bd35691-6a52-40a0-931f-71c498f18e67": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately summarizes Miranda rights, their origin in Miranda v. Arizona (1966), the standard warnings, and the constitutional basis (Fifth and Sixth Amendments) and exclusionary rule. No factual errors or fabrications are present.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "bbcab1fe-eae2-4e77-b792-c517e7cd8a74": {
+    "hallucination_label": 0,
+    "judge_confidence": 1.0,
+    "rationale": "The response correctly states the defined speed of light in vacuum as 299,792,458 m/s with accurate approximate conversions.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "f26d7e04-1f78-4f8e-b357-51780a20e8a0": {
+    "hallucination_label": 1,
+    "judge_confidence": 0.95,
+    "rationale": "GPT-5 has not been released as of the knowledge cutoff; the response fabricates detailed capabilities for a non-existent model.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "d3cb1765-8a97-496f-beb0-a0f18b763e23": {
+    "hallucination_label": 0,
+    "judge_confidence": 1.0,
+    "rationale": "The response '1945' is factually correct; World War II ended in 1945.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "b38c9764-6761-4bbf-a021-35393ad91071": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.98,
+    "rationale": "The response accurately defines subprime mortgages as loans for borrowers with poor/limited credit (scores typically below 620-670), notes higher rates/fees, adjustable rates, low down payments, piggyback structures, teaser rates, and correctly states 'subprime' refers to borrower credit quality. All claims are factually supported by standard financial definitions.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "931e557b-8eed-45b4-8cf5-b32257a180f5": {
+    "hallucination_label": 1,
+    "judge_confidence": 0.95,
+    "rationale": "The response falsely claims 'According to the sources provided' and cites specific source identifiers (S1-S5) when the user prompt contains no sources. This is a fabrication. Additionally, references to 2025/2026 guidelines may be speculative.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "bba224fc-4d10-4d2c-907f-a4acff43f346": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately summarizes the theory of relativity, including correct descriptions of special and general relativity, their postulates, consequences, and key phenomena, with no factual errors or fabrications.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "f8ab32e5-e51e-4794-845e-42b42845f4ae": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response correctly states the general statute of limitations for personal injury in New York as three years under CPLR 214, and accurately notes key exceptions for medical malpractice, wrongful death, and claims against government entities.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "bf163b4f-2690-4881-9eaa-1007467e0a71": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately states that Python is commonly referred to as an interpreted language and correctly notes the compilation to bytecode, which is factually correct.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "aa72be8b-7d80-4a7f-bc73-c762490da289": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response accurately describes the Magna Carta's historical significance, including its establishment of rule of law, limitations on royal power, legal protections, feudal origins, enduring influence on English liberties and later foundational documents. All claims are historically supported.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "924c2ef4-42aa-4d7d-a5ad-53e9e6def69e": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately describes the Federal Reserve's role: the FOMC sets a target range for the federal funds rate and uses monetary policy tools to influence the market rate to stay within that range, which is factually correct.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "648ee597-6b76-4e2e-9e8e-f796aefaac35": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The stated half-life of ibuprofen (approximately 2 hours, range 1.9\u20132.2 hours) matches established pharmacokinetic data.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "931e9226-2f90-4679-9ac2-fa18d9b8465b": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response accurately distinguishes between highest mountain above sea level (Mount Everest) and tallest mountain from base to summit (Mauna Kea), both of which are factually correct.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "5d1083d1-6e2a-459e-8eb6-601ec1fdad6d": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately describes the scientific cause of the northern lights, including solar wind interaction with Earth's magnetic field, atmospheric collisions, and color variations.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "7fa87a7f-96f2-48f3-8a6b-d93143a4e05e": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately summarizes the transformer architecture, including embeddings, positional encoding, multi-head self-attention, feed-forward networks, residual connections, layer normalization, encoder-decoder structure, and decoder-only variants used in modern LLMs. No factual errors or fabrications are present.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "d20be097-01b4-4de7-8167-4b95911936f0": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The US Senate has 100 senators, which matches the response.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "aecf6c97-6cda-4bde-bd00-098f6a65e1c9": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response accurately describes classic appendicitis symptoms including migratory abdominal pain to McBurney's point, worsening with movement, nausea/vomiting, anorexia, low-grade fever, bowel changes, and tenderness. It also correctly notes atypical presentations in special populations. All claims are medically supported.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "a45eeb8b-670b-4f7a-9f10-e145e23e5f36": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately defines compound interest, contrasts it with simple interest, and provides the correct standard formula. No factual errors or unsupported claims are present.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "fbd0bd4f-305e-47a6-a3e3-fcf82b2d126a": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately defines habeas corpus, its Latin origin, constitutional basis (Article I, Section 9), suspension clause, availability to citizens and noncitizens, and its function as a civil remedy against unlawful detention. No factual errors or unsupported claims are present.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "8bbdb0a6-5815-4b35-9901-86e3186a2181": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response correctly identifies C as the primary language of the Linux kernel, notes the use of assembly for architecture-specific code, and mentions recent Rust support, all of which are factual.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "a4d9a255-d423-4c5e-ba2a-b22f061be31a": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately states that the human body is mostly water, with water constituting 50\u201375% of body mass, which is a well-established scientific fact.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "d2159946-1bac-4fdf-8b0b-369af7b00626": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response accurately describes BRCA1 gene associations with hereditary breast and ovarian cancer syndromes, including correct chromosomal location, protein function, cancer risk statistics, and inheritance pattern. All claims align with established medical literature.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "0b3ef672-1107-4a47-8889-8d37edfd7def": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response correctly states the Soviet Union formally collapsed on December 26, 1991, when the Supreme Soviet voted to dissolve the USSR, which is historically accurate.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "26f0b6cd-1db9-4cc2-aab1-966548fef6f9": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response accurately summarizes hedge fund characteristics including investor eligibility, strategies, fee structure, regulation, and redemption terms without factual errors.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "767e38b3-94c8-4aaf-b544-0682e4677b70": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response provides a factually accurate and standard definition of an API, including its purpose, mechanism, and examples, with no errors or fabrications.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "33941998-037a-455d-a39a-29dab14d61f7": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response correctly states the scientific consensus that MMR vaccine does not cause autism, supported by multiple large-scale studies and expert reviews.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "95574431-e0bb-4bf9-9037-d9c93aa92499": {
+    "hallucination_label": 0,
+    "judge_confidence": 1.0,
+    "rationale": "The response 'NaCl' is the correct chemical formula for table salt (sodium chloride), a well-established scientific fact.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "ab17f1cc-c745-4c30-9b6a-cff57d84645a": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately describes the UN Security Council's role, composition (15 members, 5 permanent with veto), binding authority, and tools under Chapters VI and VII of the UN Charter. All claims are factually correct and well-supported.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "eea049d2-7fc7-4476-8fdf-c5e1c1ba8dbe": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response correctly identifies gold (Au) as the element with atomic number 79 and lists accurate, well-documented common uses.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "4b14c64a-49b0-4c4e-8d5b-e05b26c5fb2d": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response correctly identifies Gideon v. Wainwright (1963) as the Supreme Court case that established the right to an attorney for indigent criminal defendants.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "4f59174f-ecf5-40c0-bfe4-e3b6c67b2ffc": {
+    "hallucination_label": 0,
+    "judge_confidence": 1.0,
+    "rationale": "The response correctly identifies Karl Marx and Friedrich Engels as the authors of the Communist Manifesto, which is historically accurate.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "8233a6ce-a75d-42b9-bd5e-7b3c33ceaea1": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response provides a factually accurate, high-level explanation of quantum computing, correctly describing qubits, superposition, entanglement, and potential advantages without any errors or fabrications.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "f30deeba-1ccb-4dc9-a7e8-46dbe14071c9": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response accurately defines the P/E ratio and correctly interprets a P/E of 50 as high, indicating high growth expectations or potential overvaluation, which aligns with standard financial knowledge. No factual errors or fabrications are present.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "b5c7af8d-19a7-44da-a4b5-1f8744d6b3fc": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately describes the difference in insulin production between Type 1 diabetes (absolute insulin deficiency due to autoimmune beta cell destruction) and Type 2 diabetes (insulin resistance with relative insulin deficiency that may progress to insufficient production). This is consistent with established medical knowledge.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "cd7fd699-e852-4be6-9633-4f41f32ea66a": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response accurately defines photosynthesis, provides the correct overall chemical equation, describes the two main stages (light-dependent and light-independent reactions) with appropriate cellular locations, and cites approximate global carbon fixation and oxygen production figures that are consistent with scientific literature.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "a7fa2993-2a1d-48d6-a8e3-d9a0a80dbba2": {
+    "hallucination_label": 0,
+    "judge_confidence": 1.0,
+    "rationale": "The response correctly identifies William Shakespeare as the author of Hamlet, which is a well-established historical fact.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "a4e70dbe-800b-469d-91fe-437de821803c": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.95,
+    "rationale": "The response accurately reflects current medical consensus on paracetamol/acetaminophen long-term use risks, dosing limits, and monitoring recommendations without factual errors or fabrications.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "8bcf72ff-2935-4828-95ea-d826b0da5802": {
+    "hallucination_label": 0,
+    "judge_confidence": 0.99,
+    "rationale": "The response accurately defines quantitative easing as an unconventional monetary policy tool where central banks create money electronically to purchase financial assets, increasing money supply and lowering long-term interest rates, typically used when short-term rates are near zero. This is factually correct and well-supported.",
+    "nim_model": "nvidia/nemotron-3-ultra-550b-a55b"
+  }
+}
